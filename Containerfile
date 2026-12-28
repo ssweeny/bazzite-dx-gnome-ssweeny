@@ -3,7 +3,7 @@ FROM scratch AS ctx
 COPY build_files /
 
 # Base Image
-FROM ghcr.io/ublue-os/bazzite-dx-gnome:stable@sha256:3cb6725714c5389cd168351a7c3d77a99a4abd89f2f28dc4132ed21681e4f263
+FROM ghcr.io/ublue-os/bazzite-dx-gnome:stable@sha256:8caa992bdc230ece7cef736d99c1dede0be1d478ed70e1435a573b3b47c1e961
 
 ## Other possible base images include:
 # FROM ghcr.io/ublue-os/bazzite:latest
